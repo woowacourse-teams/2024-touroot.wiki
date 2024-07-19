@@ -6,7 +6,7 @@
 - [사용자 시나리오]()
 ## 개발
 ### 공통
-- [커밋 컨벤션]()
+- [커밋 컨벤션](https://github.com/woowacourse-teams/2024-touroot/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [깃 브랜치 전략](https://github.com/woowacourse-teams/2024-touroot/wiki/%F0%9F%8C%B2-%EA%B9%83-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
 ### 백엔드
 - [코드 컨벤션]()
