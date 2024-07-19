@@ -7,7 +7,7 @@
 ## 개발
 ### 공통
 - [커밋 컨벤션]()
-- [깃 브랜치 전략]()
+- [깃 브랜치 전략](https://github.com/woowacourse-teams/2024-touroot/wiki/%F0%9F%8C%B2-%EA%B9%83-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
 ### 백엔드
 - [코드 컨벤션]()
 - [기술 스택 및 선정 이유]()
