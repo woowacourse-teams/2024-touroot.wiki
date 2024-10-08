@@ -1,9 +1,9 @@
 # 🛣️ 투룻
 ## 프로젝트
 - [프로젝트 소개](https://github.com/woowacourse-teams/2024-touroot/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
-- [팀 문화]()
-- [그라운드 룰]()
-- [사용자 시나리오]()
+- [팀 문화](https://github.com/woowacourse-teams/2024-touroot/wiki/%ED%8C%80-%EB%AC%B8%ED%99%94)
+- [그라운드 룰](https://github.com/woowacourse-teams/2024-touroot/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+- [사용자 시나리오](https://github.com/woowacourse-teams/2024-touroot/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
 ## 개발
 ### 공통
 - [커밋 컨벤션](https://github.com/woowacourse-teams/2024-touroot/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
